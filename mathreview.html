@@ -1,0 +1,299 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.3">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;Year 1 Math Daily Review&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link href="https://fonts.googleapis.com/css2?family=Andika&amp;display=swap" rel="stylesheet"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>:root {<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>--bg-color: #fcfcfc;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>--text-color: #222;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>--accent-color: #005bb5;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>--maori-color: #b33939;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>* { box-sizing: border-box; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>body {<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Andika', sans-serif;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: var(--bg-color);<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: var(--text-color);<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 0;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>flex-direction: column;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>height: 100vh;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Navigation Bar */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>nav {<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #f0f0f0;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 15px;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>justify-content: center;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>gap: 12px;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-bottom: 3px solid #ddd;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>flex-wrap: wrap;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>button {<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Andika', sans-serif;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 12px 24px;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.2rem;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>cursor: pointer;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 2px solid #bbb;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: white;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: 0.2s;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>button:hover { background: #f9f9f9; border-color: var(--accent-color); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.active-nav { background: var(--accent-color) !important; color: white !important; border-color: var(--accent-color); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Controls */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.controls {<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 15px;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #e8e8e8;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>justify-content: center;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>align-items: center;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>gap: 25px;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.1rem;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>select { font-family: 'Andika'; padding: 5px; font-size: 1rem; border-radius: 4px; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Main Workspace */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>#display-area {<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>flex-grow: 1;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>flex-direction: column;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>justify-content: center;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>align-items: center;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 40px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.huge-text { font-size: clamp(8rem, 25vw, 15rem); margin: 0; line-height: 1; font-weight: bold; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.maori-text { font-size: clamp(2rem, 8vw, 4.5rem); color: var(--maori-color); margin-top: 10px; min-height: 1.2em; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.instruction { font-size: 2.2rem; color: #666; margin-bottom: 20px; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Number Line Section */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>#number-line-wrapper { width: 95%; max-width: 1200px; position: relative; height: 180px; margin-top: 20px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.line-base { width: 100%; height: 6px; background: #333; position: absolute; top: 50%; border-radius: 3px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.tick { position: absolute; width: 2px; height: 20px; background: #999; top: 44%; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.tick.major-tick { height: 50px; top: 36%; background: #000; width: 4px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.tick-label { position: absolute; top: 75%; transform: translateX(-50%); font-size: 1.8rem; font-weight: bold; }</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.student-point {<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: absolute;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 35px;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>height: 35px;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 50%;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>top: 40%;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>transform: translateX(-50%);<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: none;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 4px solid white;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 4px 10px rgba(0,0,0,0.3);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>z-index: 10;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Base 10 Visualization */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.blocks-stage { display: flex; gap: 40px; margin-top: 20px; justify-content: center; align-items: flex-end; min-height: 250px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.column-label { font-size: 1.5rem; color: #777; margin-bottom: 10px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.block-group { display: flex; flex-wrap: wrap; max-width: 400px; gap: 8px; justify-content: center; }</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.ten-rod {<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 40px; height: 200px;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #3498db; border: 2px solid #2471a3;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-image: linear-gradient(to bottom, transparent 90%, rgba(0,0,0,0.2) 10%);<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-size: 100% 10%;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.one-cube { width: 40px; height: 40px; background: #e74c3c; border: 2px solid #c0392b; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.hidden { display: none !important; }</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>@media (max-width: 600px) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>nav button { padding: 8px 12px; font-size: 0.9rem; }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.huge-text { font-size: 6rem; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;nav&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button onclick="changeSection(1)" id="btn1"&gt;1. Say It&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button onclick="changeSection(2)" id="btn2"&gt;2. Write It&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button onclick="changeSection(3)" id="btn3"&gt;3. Locate It&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button onclick="changeSection(4)" id="btn4"&gt;4. Build It&lt;/button&gt;</p>
+<p class="p1">&lt;/nav&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="controls"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>Range:<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;select id="rangeSelect" onchange="refreshQuestion()"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;option value="10"&gt;0 - 10&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;option value="20"&gt;0 - 20&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;option value="50"&gt;0 - 50&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;option value="100" selected&gt;0 - 100&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;label style="cursor:pointer; user-select:none;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;input type="checkbox" id="maoriCheck" onchange="syncMaori()"&gt; Te Reo Māori</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button onclick="refreshQuestion()" style="background: #e1f5fe; border-color: #03a9f4;"&gt;Next Question ↻&lt;/button&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div id="display-area"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="panel1" class="panel"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="instruction"&gt;Tēnā, kōrero mai... What is this number?&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="say-val" class="huge-text"&gt;--&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="say-reo" class="maori-text"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="panel2" class="panel hidden"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="instruction"&gt;Write this on your whiteboard...&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="font-size: 8rem; color: #eee; border: 4px dashed #ddd; padding: 20px; border-radius: 20px;"&gt;?&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p id="prompt-text" style="font-size: 2rem; margin: 20px 0; color: var(--accent-color);"&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button onclick="toggleVisibility('write-ans-area')" style="margin-top:20px;"&gt;Reveal Answer&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="write-ans-area" class="hidden"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div id="write-val" class="huge-text"&gt;--&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div id="write-reo" class="maori-text"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="panel3" class="panel hidden" style="width:100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="instruction"&gt;Where do &lt;span id="t1" style="color:var(--accent-color); font-weight:bold;"&gt;?&lt;/span&gt; and &lt;span id="t2" style="color:var(--maori-color); font-weight:bold;"&gt;?&lt;/span&gt; go?&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="number-line-wrapper"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="line-base"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div id="tick-container"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div id="dot1" class="student-point" style="background: var(--accent-color);"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div id="dot2" class="student-point" style="background: var(--maori-color);"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button onclick="showDots()" style="margin-top:100px;"&gt;Check Locations&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="panel4" class="panel hidden"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="instruction"&gt;How many Tens and Ones in &lt;span id="pv-val" style="font-weight:bold;"&gt;--&lt;/span&gt;?&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button onclick="toggleVisibility('pv-result')"&gt;Show Base-10 Blocks&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="pv-result" class="hidden"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="blocks-stage"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="column-label"&gt;Tens&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div id="tens-box" class="block-group"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="column-label"&gt;Ones&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div id="ones-box" class="block-group"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h2 id="pv-summary" style="font-size: 2.5rem; margin-top: 30px;"&gt;&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const reoData = {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>0: "kore", 1: "tahi", 2: "rua", 3: "toru", 4: "whā", 5: "rima", 6: "ono", 7: "whitu", 8: "waru", 9: "iwa", 10: "tekau",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>11: "tekau mā tahi", 12: "tekau mā rua", 13: "tekau mā toru", 14: "tekau mā whā", 15: "tekau mā rima",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>16: "tekau mā ono", 17: "tekau mā whitu", 18: "tekau mā waru", 19: "tekau mā iwa", 20: "rua tekau",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>21: "rua tekau mā tahi", 22: "rua tekau mā rua", 23: "rua tekau mā toru", 24: "rua tekau mā whā", 25: "rua tekau mā rima",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>26: "rua tekau mā ono", 27: "rua tekau mā whitu", 28: "rua tekau mā waru", 29: "rua tekau mā iwa", 30: "toru tekau"</p>
+<p class="p1"><span class="Apple-converted-space">    </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>let state = { current: 0, section: 1 };</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function syncMaori() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const isEnabled = document.getElementById('maoriCheck').checked;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const name = (state.current &lt;= 30) ? reoData[state.current] : "";</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('say-reo').innerText = isEnabled ? name : "";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('write-reo').innerText = isEnabled ? name : "";</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function changeSection(n) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>state.section = n;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.querySelectorAll('.panel').forEach(p =&gt; p.classList.add('hidden'));</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.querySelectorAll('nav button').forEach(b =&gt; b.classList.remove('active-nav'));</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('panel' + n).classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('btn' + n).classList.add('active-nav');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>refreshQuestion();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function refreshQuestion() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const max = parseInt(document.getElementById('rangeSelect').value);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>state.current = Math.floor(Math.random() * (max + 1));</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Panels 1 &amp; 2</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('say-val').innerText = state.current;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('write-val').innerText = state.current;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('write-ans-area').classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const prompts = ["Write the number", "Write the number before", "Write the number after", "Write 10 more"];</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('prompt-text').innerText = prompts[Math.floor(Math.random()*prompts.length)];</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Panel 3 (Number Line)</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const v1 = Math.floor(Math.random() * (max + 1));</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const v2 = Math.floor(Math.random() * (max + 1));</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('t1').innerText = v1;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('t2').innerText = v2;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('dot1').style.display = 'none';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('dot2').style.display = 'none';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>renderLine(max, v1, v2);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Panel 4 (Place Value)</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('pv-val').innerText = state.current;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('pv-result').classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>renderBlocks(state.current);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>syncMaori();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function renderLine(max, v1, v2) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const container = document.getElementById('tick-container');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>container.innerHTML = `&lt;div class="tick-label" style="left: 0%"&gt;0&lt;/div&gt;&lt;div class="tick-label" style="left: 100%"&gt;${max}&lt;/div&gt;`;</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>for(let i=0; i&lt;=max; i++) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>let pos = (i / max) * 100;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>let big = (i % 10 === 0 || i === max);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>container.innerHTML += `&lt;div class="tick ${big?'major-tick':''}" style="left: ${pos}%"&gt;&lt;/div&gt;`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('dot1').style.left = (v1/max*100) + '%';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('dot2').style.left = (v2/max*100) + '%';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function renderBlocks(n) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const tens = Math.floor(n / 10);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const ones = n % 10;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const tBox = document.getElementById('tens-box');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const oBox = document.getElementById('ones-box');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>tBox.innerHTML = ''; oBox.innerHTML = '';</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>for(let i=0; i&lt;tens; i++) tBox.innerHTML += `&lt;div class="ten-rod"&gt;&lt;/div&gt;`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>for(let i=0; i&lt;ones; i++) oBox.innerHTML += `&lt;div class="one-cube"&gt;&lt;/div&gt;`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('pv-summary').innerText = `${tens} Tens and ${ones} Ones`;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function toggleVisibility(id) { document.getElementById(id).classList.toggle('hidden'); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function showDots() { document.getElementById('dot1').style.display = 'block'; document.getElementById('dot2').style.display = 'block'; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Start</p>
+<p class="p1"><span class="Apple-converted-space">    </span>changeSection(1);</p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
